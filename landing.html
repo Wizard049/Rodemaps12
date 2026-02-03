@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevPath 2026 - Master Your Future</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body class="landing-body">
+
+    <nav class="landing-nav">
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="logo-icon">
+                <path d="M12 2L2 7l10 5 10-5-10-5zm0 9l2.5-1.25L12 8.5l-2.5 1.25L12 11zm0 2.5l-5-2.5-5 2.5L12 22l10-8.5-5-2.5-5 2.5z"/>
+            </svg>
+            <span>DevPath</span>
+        </div>
+        
+        <button id="theme-toggle-landing" onclick="toggleTheme()">
+            <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58c-.39-.39-1.03-.39-1.41 0-.39.39-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37c-.39-.39-1.03-.39-1.41 0-.39.39-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0 .39-.39.39-1.03 0-1.41l-1.06-1.06zm1.06-10.96c.39-.39.39-1.03 0-1.41-.39-.39-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.36c.39-.39.39-1.03 0-1.41-.39-.39-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z"/></svg>
+            <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="hidden"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9c0-.46-.04-.92-.1-1.36-.98 1.37-2.58 2.26-4.4 2.26-3.03 0-5.5-2.47-5.5-5.5 0-1.82.89-3.42 2.26-4.4-.44-.06-.9-.1-1.36-.1z"/></svg>
+        </button>
+    </nav>
+
+    <div class="landing-container">
+        <header class="hero-section">
+            <h1 class="hero-title">Master Your <span class="gradient-text">Tech Career</span></h1>
+            <p class="hero-subtitle">The ultimate interactive roadmap for Developers, Engineers, and AI Pioneers. Choose your path and start building today.</p>
+            
+            <a href="main.html" class="cta-button">Launch Roadmap 🚀</a>
+        </header>
+
+        <div class="tracks-grid">
+            <div class="track-card web-card"><div class="icon-box">🌐</div><h3>Web Development</h3><p>Master React, Next.js, and Fullstack.</p></div>
+            <div class="track-card app-card"><div class="icon-box">📱</div><h3>App Development</h3><p>Build iOS and Android apps.</p></div>
+            <div class="track-card devops-card"><div class="icon-box">⚙️</div><h3>DevOps</h3><p>Automate deployment with Docker & K8s.</p></div>
+            <div class="track-card aiml-card"><div class="icon-box">🧠</div><h3>AI & Machine Learning</h3><p>Deep Learning and Python.</p></div>
+            <div class="track-card sec-card"><div class="icon-box">🛡️</div><h3>Cybersecurity</h3><p>Red Teaming and Ethical Hacking.</p></div>
+            <div class="track-card agentic-card"><div class="icon-box">🤖</div><h3>Agentic AI</h3><p>Build autonomous AI agents.</p></div>
+        </div>
+    </div>
+
+        <script src="main.js"></script>
+        <script type="text/javascript">
+    (function (l) {
+      if (l.search[1] === "/") {
+        var decoded = l.search
+          .slice(1)
+          .split("&")
+          .map(function (s) {
+            return s.replace(/~and~/g, "&");
+          })
+          .join("?");
+        window.history.replaceState(
+          null,
+          null,
+          l.pathname.slice(0, -1) + decoded + l.hash
+        );
+      }
+    })(window.location);
+  </script>
+</body>
+</html>
